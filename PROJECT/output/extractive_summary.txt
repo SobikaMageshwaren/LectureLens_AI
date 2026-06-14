@@ -1,0 +1,1 @@
+once weve got that, the first stage of nlp is called tokenization. and when we ask a computer to do that, that is nlp or natural language processing. we can use nlp to tell us.

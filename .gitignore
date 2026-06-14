@@ -1,0 +1,6 @@
+.env
+*.env
+*.wav
+wav_files/
+pipeline_output/
+PROJECT/pipeline_output/
